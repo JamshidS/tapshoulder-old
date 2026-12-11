@@ -18,7 +18,7 @@ jobs:
     steps:
       # This repository uses the SHA-256 object format; `git init` on runners defaults to SHA-1.
       # Set only here: other actions that check out SHA-1 repositories must keep the default.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         env:
           GIT_DEFAULT_HASH: sha256
       - uses: actions/setup-python@v5
@@ -41,7 +41,7 @@ jobs:
     steps:
       # This repository uses the SHA-256 object format; `git init` on runners defaults to SHA-1.
       # Set only here: other actions that check out SHA-1 repositories must keep the default.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         env:
           GIT_DEFAULT_HASH: sha256
       - uses: actions/setup-python@v5
@@ -65,7 +65,7 @@ jobs:
     steps:
       # This repository uses the SHA-256 object format; `git init` on runners defaults to SHA-1.
       # Set only here: other actions that check out SHA-1 repositories must keep the default.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         env:
           GIT_DEFAULT_HASH: sha256
       - uses: actions/setup-node@v4
@@ -86,7 +86,7 @@ jobs:
     steps:
       # This repository uses the SHA-256 object format; `git init` on runners defaults to SHA-1.
       # Set only here: other actions that check out SHA-1 repositories must keep the default.
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         env:
           GIT_DEFAULT_HASH: sha256
       - uses: docker/setup-buildx-action@v3
